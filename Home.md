@@ -7,3 +7,7 @@ All the software used in this tutorial is free, and all except Unity is open-sou
 2. [Inkscape](https://inkscape.org/release/) (1.0.2 used for this tutorial)
 3. [Unity](https://unity3d.com/unity/whats-new/2018.3.10) (2018.3 **REQUIRED**)
 4. [Beat Saber](https://www.beatsaber.com/) (Obviously)
+
+## Included files
+1. [Blender Application Template](https://github.com/TargetCrafter/BS-Lightsabers/blob/main/Tutorial%20files/BeatSaber%20Custom%20Saber.zip)
+2. [Unity project](https://github.com/TargetCrafter/BS-Lightsabers/blob/main/Tutorial%20files/CustomSaberUnityProject.zip)
