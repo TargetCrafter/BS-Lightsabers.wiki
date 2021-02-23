@@ -11,3 +11,6 @@ All the software used in this tutorial is free, and all except Unity is open-sou
 ## Included files
 1. [Blender Application Template](https://github.com/TargetCrafter/BS-Lightsabers/blob/main/Tutorial%20files/BeatSaber%20Custom%20Saber.zip)
 2. [Unity project](https://github.com/TargetCrafter/BS-Lightsabers/blob/main/Tutorial%20files/CustomSaberUnityProject.zip)
+
+## Tutorial steps
+1. [Preparations](https://github.com/TargetCrafter/BS-Lightsabers/wiki/Preparations)
