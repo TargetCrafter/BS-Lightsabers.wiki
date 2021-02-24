@@ -14,3 +14,4 @@ All the software used in this tutorial is free, and all except Unity is open-sou
 
 ## Tutorial steps
 1. [Preparations](https://github.com/TargetCrafter/BS-Lightsabers/wiki/Preparations)
+2. [Blender walkthrough](https://github.com/TargetCrafter/BS-Lightsabers/wiki/Blender-walkthrough)
