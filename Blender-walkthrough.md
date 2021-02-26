@@ -11,3 +11,13 @@ In the modeling tab, I've set up a few things:
 3. Baking\
    For making realistic sabers I've setup baking. This allows you to create the required textures.
 ![Modeling tab](https://github.com/TargetCrafter/BS-Lightsabers/blob/main/Tutorial%20files/Tutorial%20Images/ModelingTab.webp)
+
+# UV Editing
+In the UV Editing tab you'll see that the sample saber is already UV unwrapped.
+As you can see, the blade is packed smaller than the handle, as this is much less important for textures (in this saber at least).
+![UV Editing tab](https://github.com/TargetCrafter/BS-Lightsabers/blob/main/Tutorial%20files/Tutorial%20Images/UV%20EditingTab.webp)
+
+# Animation
+The layout of the animation tab has been altered to give easy access to the action editor, which i used to create multiple different animations in one file.
+The timeline has also been shortened to 15 frames, as this is long enough for most saber animations.
+![Animation tab](https://github.com/TargetCrafter/BS-Lightsabers/blob/main/Tutorial%20files/Tutorial%20Images/AnimationTab.webp)
